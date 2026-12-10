@@ -1,0 +1,43 @@
+id,category,question,answer
+1,Admissions,How do I apply for B.Tech admission?,"Apply online through the SIT admissions portal: fill the application form, upload your marksheets and pay the application fee."
+2,Admissions,What is the last date to apply for 2027 admissions?,The last date to apply for 2027 admissions is 30 June 2027.
+3,Admissions,What is the eligibility criteria for B.Tech?,"Candidates must have passed 12th grade with Physics, Mathematics and one of Chemistry or Computer Science, with at least 60% aggregate (55% for reserved categories)."
+4,Admissions,Which entrance exams are accepted?,"SIT accepts JEE Main, state CET scores and the SIT Entrance Exam (SITEEE)."
+5,Admissions,What is the application fee?,"The application fee is Rs 1,000. Female applicants pay a reduced fee of Rs 500."
+6,Admissions,Does SIT offer an MCA programme?,Yes. SIT offers a 2-year MCA programme. Applicants need a bachelor's degree with Mathematics at 10+2 or graduation level and at least 50% marks.
+7,Admissions,Which documents are needed at the time of admission?,"Bring 10th and 12th marksheets, transfer certificate, entrance exam scorecard, an ID proof, 6 passport-size photographs and a caste certificate if applicable."
+8,Fees,What is the annual tuition fee for B.Tech?,"The B.Tech tuition fee is Rs 1,45,000 per year."
+9,Fees,What is the annual tuition fee for MCA?,"The MCA tuition fee is Rs 1,10,000 per year."
+10,Fees,Can fees be paid in instalments?,Yes. Fees can be paid in two instalments: 60% at the start of the odd semester and the remaining 40% before the start of the even semester.
+11,Fees,What is the fee refund policy?,"If you withdraw at least 15 days before commencement you get a full refund minus Rs 5,000 processing fee. Within the first 15 days after commencement 50% is refunded. After that there is no refund."
+12,Scholarships,Is there a merit scholarship?,"Yes. Students with 95% or more in 12th grade, or a JEE Main rank under 5,000, receive a 50% tuition waiver."
+13,Scholarships,Is there a need-based scholarship?,Students whose family income is below Rs 3 lakh per year can get a 25% tuition waiver. Applications must be submitted by 31 July.
+14,Hostel,Is hostel accommodation available?,Yes. SIT has separate boys' and girls' hostels with 800 beds in total.
+15,Hostel,What are the hostel fees?,"Hostel fee is Rs 80,000 per year including mess for a double-occupancy room. A single room costs Rs 1,10,000 per year."
+16,Hostel,What is the hostel curfew?,Hostel gates close at 10 PM. Late entry needs prior approval from the warden.
+17,Academics,How long is the B.Tech programme?,"The B.Tech programme lasts 4 years, divided into 8 semesters."
+18,Academics,Which B.Tech branches are offered?,"SIT offers Computer Science and Engineering, AI and Machine Learning, Electronics and Communication, Mechanical Engineering and Civil Engineering."
+19,Academics,What is the minimum attendance requirement?,Students need at least 75% attendance in each course to be allowed to sit the end-semester exam.
+20,Academics,What is the grading system?,SIT uses a 10-point CGPA system. The pass mark in every course is 40%.
+21,Academics,When are supplementary exams held?,Supplementary exams are held in June and December. A student gets a maximum of 3 attempts per course.
+22,Academics,When do the semesters start?,The odd semester starts in August and the even semester starts in January.
+23,Academics,How do I apply for exam revaluation?,Apply within 7 days of the result announcement. The revaluation fee is Rs 500 per paper.
+24,Placements,Who runs the placement cell?,The Training and Placement Office (TPO) is headed by Dr. R. Menon.
+25,Placements,What were the placement statistics last year?,Last year's average package was 6.2 LPA and the highest package was 28 LPA.
+26,Placements,Who is eligible to sit for campus placements?,Students need a CGPA of at least 6.0 and no active backlogs.
+27,Placements,Is an internship mandatory?,Yes. Every B.Tech student must complete a minimum 8-week internship during the summer break after the 6th semester.
+28,Library,What are the library timings?,The library is open 8 AM to 10 PM Monday to Saturday and 10 AM to 4 PM on Sunday.
+29,Library,How many books can I borrow?,Undergraduate students can borrow 4 books for 14 days. The late fine is Rs 2 per day per book.
+30,Campus,Is Wi-Fi available on campus?,Yes. There is campus-wide Wi-Fi with 100 Mbps speed. Log in using your student ID.
+31,Campus,What sports facilities are available?,"SIT has a cricket ground, basketball and tennis courts, indoor badminton courts and a gym."
+32,Campus,Is college transport available?,"College buses run on 12 routes across the city. The annual bus fee is Rs 24,000."
+33,Campus,What are the cafeteria timings?,The main canteen is open from 8 AM to 8 PM and serves both vegetarian and non-vegetarian food.
+34,Campus,What student clubs exist?,"Clubs include the Coding Club, Robotics Club, Cultural Club, NSS and the Entrepreneurship Cell."
+35,Campus,Is there a dress code?,There is no strict uniform. Lab coats are required in laboratories and the ID card must be worn on campus.
+36,Campus,What is the ragging policy?,SIT has a zero-tolerance ragging policy enforced by an Anti-Ragging Committee. Complaints can be made through the anti-ragging helpline.
+37,Campus,Are medical facilities available?,An on-campus health centre has a doctor from 9 AM to 5 PM and an ambulance is available 24x7.
+38,Contact,How can I contact the admissions office?,"Email admissions@sit.example.edu or call +91-80-5550-1234, Monday to Friday, 9 AM to 5 PM."
+39,Contact,Where is SIT located?,"SIT is located in Electronic City, Bengaluru, Karnataka."
+40,Research,Does SIT offer a PhD programme?,"Yes. PhD programmes are offered in CSE, ECE and Mechanical Engineering, with admissions twice a year."
+41,Admissions,What is the application fee? ,"The application fee is Rs 1,000. Female applicants pay a reduced fee of Rs 500."
+42,Campus,Is there a swimming pool?,

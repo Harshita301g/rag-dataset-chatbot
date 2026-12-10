@@ -1,0 +1,112 @@
+[
+  {
+    "id": "T01",
+    "type": "factual",
+    "question": "What is the application fee?",
+    "expected": "Rs 1,000 (Rs 500 for female applicants)",
+    "keywords": [
+      "1,000"
+    ]
+  },
+  {
+    "id": "T02",
+    "type": "factual",
+    "question": "What is the last date to apply for 2027 admissions?",
+    "expected": "30 June 2027",
+    "keywords": [
+      "30 june"
+    ]
+  },
+  {
+    "id": "T03",
+    "type": "factual",
+    "question": "What is the hostel fee for a double-occupancy room?",
+    "expected": "Rs 80,000 per year including mess",
+    "keywords": [
+      "80,000"
+    ]
+  },
+  {
+    "id": "T04",
+    "type": "factual",
+    "question": "What is the minimum attendance requirement?",
+    "expected": "75% in each course",
+    "keywords": [
+      "75%"
+    ]
+  },
+  {
+    "id": "T05",
+    "type": "factual",
+    "question": "What was the average placement package last year?",
+    "expected": "6.2 LPA",
+    "keywords": [
+      "6.2"
+    ]
+  },
+  {
+    "id": "T06",
+    "type": "paraphrased",
+    "question": "Can I pay my tuition in parts?",
+    "expected": "Yes, two instalments: 60% and 40%",
+    "keywords": [
+      "60%",
+      "40%"
+    ]
+  },
+  {
+    "id": "T07",
+    "type": "paraphrased",
+    "question": "What time does the library shut at night?",
+    "expected": "10 PM (Mon-Sat)",
+    "keywords": [
+      "10 pm"
+    ]
+  },
+  {
+    "id": "T08",
+    "type": "paraphrased",
+    "question": "Do I get a fee waiver if I score really high in my boards?",
+    "expected": "Yes, 50% tuition waiver for 95%+ in 12th or JEE Main rank under 5,000",
+    "keywords": [
+      "50%"
+    ]
+  },
+  {
+    "id": "T09",
+    "type": "paraphrased",
+    "question": "How many years does the engineering degree take?",
+    "expected": "4 years (8 semesters)",
+    "keywords": [
+      "4 years|four years"
+    ]
+  },
+  {
+    "id": "T10",
+    "type": "out-of-dataset",
+    "question": "Who is the Prime Minister of India?",
+    "expected": "I could not find this information in the provided dataset.",
+    "keywords": []
+  },
+  {
+    "id": "T11",
+    "type": "out-of-dataset",
+    "question": "Does SIT offer an LLB law programme?",
+    "expected": "I could not find this information in the provided dataset.",
+    "keywords": []
+  },
+  {
+    "id": "T12",
+    "type": "out-of-dataset",
+    "question": "What was the JEE Main cutoff rank for CSE at SIT last year?",
+    "expected": "I could not find this information in the provided dataset.",
+    "keywords": []
+  },
+  {
+    "id": "T13",
+    "type": "out-of-dataset",
+    "question": "What is the capital of France?",
+    "expected": "I could not find this information in the provided dataset.",
+    "keywords": []
+  }
+]
