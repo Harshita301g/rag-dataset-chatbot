@@ -38,7 +38,7 @@ streamlit run app.py
 ## Run the evaluation
 
 ```bash
-python evaluate.py --provider groq --model llama-3.3-70b-versatile
+python evaluate.py --provider groq --model openai/gpt-oss-120b
 ```
 
 Runs the 13 questions in `data/test_questions.json` (factual, paraphrased, out-of-dataset) and writes
@@ -64,3 +64,8 @@ CSV or JSON with columns `question`, `answer` and optionally `category`/`id`. Yo
 - The threshold (default 0.30) is tunable in the sidebar. Too high → refuses valid paraphrases; too low → the LLM sees irrelevant context (the prompt still tells it to refuse).
 - Groq's model catalogue changes; if a model name is rejected, pick a current one from the Groq docs and enter it in the sidebar.
 - Small datasets use exact search (`IndexFlatIP`); switch to an IVF/HNSW index for large data.
+
+## Screenshots
+![Factual](screenshots/1_factual.png)
+![Paraphrased](screenshots/2_paraphrase.png)
+![Out-of-dataset refusal](screenshots/3_refusal.png)
